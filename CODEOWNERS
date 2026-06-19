@@ -1,0 +1,12 @@
+```text
+# Global owners for the entire repository
+* @axip-core-team
+
+# Specialized owners for specific data formats and schemas
+/xsd/          @axip-data-engineers
+/xml_samples/  @axip-data-engineers
+
+# Configuration files ownership
+/config/       @axip-devops-team
+
+```
